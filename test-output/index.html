@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">4 suites, 2 failed tests</span>
+      <span class="top-banner-font-1">4 suites, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -103,12 +103,12 @@
                     <div class="method-list-content passed suite-NegativeTestSuite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NegativeTestSuite" title="com.herokuapp.login.tests.NegativeLoginTests" class="method navigator-link" hash-for-method="loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)">loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-NegativeTestSuite" title="com.herokuapp.login.tests.NegativeLoginTests" class="method navigator-link" hash-for-method="loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!)">loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NegativeTestSuite" title="com.herokuapp.login.tests.NegativeLoginTests" class="method navigator-link" hash-for-method="loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!)">loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-NegativeTestSuite" title="com.herokuapp.login.tests.NegativeLoginTests" class="method navigator-link" hash-for-method="loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)">loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -233,7 +233,7 @@
                 </li>
                 <li>
                   <a href="#" panel-name="testlist-HomePageTestSuite" class="navigator-link ">
-                    <span class="test-stats">2 tests</span>
+                    <span class="test-stats">1 test</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -270,7 +270,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">4 methods, 2 failed,   2 passed</span>
+                    <span class="method-stats">2 methods, 1 failed,   1 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title failed">Failed methods</span>
@@ -279,11 +279,6 @@
                       <a href="#" panel-name="suite-HomePageTestSuite" class="show-methods failed suite-HomePageTestSuite"> (show)</a> <!-- show-methods failed suite-HomePageTestSuite -->
                     </span>
                     <div class="method-list-content failed suite-HomePageTestSuite">
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-HomePageTestSuite" title="com.herokuapp.homepage.tests.HomePageTests" class="method navigator-link" hash-for-method="broken_links_test">broken_links_test</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
                       <span>
                         <img src="failed.png" width="3%"/>
                         <a href="#" panel-name="suite-HomePageTestSuite" title="com.herokuapp.homepage.tests.HomePageTests" class="method navigator-link" hash-for-method="broken_links_test">broken_links_test</a> <!-- method navigator-link -->
@@ -298,11 +293,6 @@
                       <a href="#" panel-name="suite-HomePageTestSuite" class="show-methods passed suite-HomePageTestSuite"> (show)</a> <!-- show-methods passed suite-HomePageTestSuite -->
                     </span>
                     <div class="method-list-content passed suite-HomePageTestSuite">
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-HomePageTestSuite" title="com.herokuapp.homepage.tests.HomePageTests" class="method navigator-link" hash-for-method="page_elements_test">page_elements_test</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-HomePageTestSuite" title="com.herokuapp.homepage.tests.HomePageTests" class="method navigator-link" hash-for-method="page_elements_test">page_elements_test</a> <!-- method navigator-link -->
@@ -328,18 +318,18 @@
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)">
-                  </a> <!-- loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!) -->
-                  <span class="method-name">loginNegativeTest</span>
-                  <span class="parameters">(incorrectUsername,SuperSecretPassword!,Your username is invalid!)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
                   <a name="loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!)">
                   </a> <!-- loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!) -->
                   <span class="method-name">loginNegativeTest</span>
                   <span class="parameters">(tomsmith,incorrectpassword!,Your password is invalid!)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)">
+                  </a> <!-- loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!) -->
+                  <span class="method-name">loginNegativeTest</span>
+                  <span class="parameters">(incorrectUsername,SuperSecretPassword!,Your username is invalid!)</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
@@ -397,47 +387,11 @@
                   <a name="broken_links_test">
                   </a> <!-- broken_links_test -->
                   <span class="method-name">broken_links_test</span>
-                  <div class="stack-trace">java.lang.AssertionError: There are brokenlinks: [[[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -&gt; css selector: ul li a], [[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -&gt; css selector: ul li a], [[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -&gt; css selector: ul li a]] expected [true] but found [false]
+                  <div class="stack-trace">java.lang.AssertionError: There are brokenlinks: [[[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -&gt; css selector: ul li a], [[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -&gt; css selector: ul li a], [[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -&gt; css selector: ul li a]] expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.herokuapp.homepage.tests.HomePageTests.broken_links_test(HomePageTests.java:54)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:819)
-	at org.testng.TestRunner.run(TestRunner.java:619)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:630)
-	at java.base/java.lang.Thread.run(Thread.java:832)
-
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="broken_links_test">
-                  </a> <!-- broken_links_test -->
-                  <span class="method-name">broken_links_test</span>
-                  <div class="stack-trace">java.lang.AssertionError: There are brokenlinks: [[[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -&gt; css selector: ul li a], [[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -&gt; css selector: ul li a], [[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -&gt; css selector: ul li a]] expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.herokuapp.homepage.tests.HomePageTests.broken_links_test(HomePageTests.java:54)
+	at com.herokuapp.homepage.tests.HomePageTests.broken_links_test(HomePageTests.java:48)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -472,13 +426,6 @@
               <span class="class-name">com.herokuapp.homepage.tests.HomePageTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="page_elements_test">
-                  </a> <!-- page_elements_test -->
-                  <span class="method-name">page_elements_test</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
                   <a name="page_elements_test">
@@ -574,12 +521,6 @@
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
 &lt;suite thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;HomePageTestSuite&quot; verbose=&quot;3&quot;&gt;
-  &lt;test thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;HomePageTest-FF&quot; verbose=&quot;3&quot;&gt;
-    &lt;parameter name=&quot;browser&quot; value=&quot;firefox&quot;/&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;com.herokuapp.homepage.tests.HomePageTests&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- HomePageTest-FF --&gt;
   &lt;test thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;HomePageTest-CH&quot; verbose=&quot;3&quot;&gt;
     &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
     &lt;classes&gt;
@@ -598,7 +539,7 @@
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite thread-count=&quot;3&quot; name=&quot;Master Test Suite&quot; verbose=&quot;3&quot;&gt;
+&lt;suite thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;Master Test Suite&quot; verbose=&quot;3&quot;&gt;
   &lt;suite-files&gt;
     &lt;suite-file path=&quot;homepage_tests_suite.xml&quot;/&gt;
     &lt;suite-file path=&quot;negative_login_tests_suite.xml&quot;/&gt;
@@ -650,9 +591,6 @@
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <ul>
-              <li>
-                <span class="test-name">HomePageTest-FF (1 class)</span>
-              </li>
               <li>
                 <span class="test-name">HomePageTest-CH (1 class)</span>
               </li>
@@ -714,24 +652,24 @@ data.addRows(4);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'loginNegativeTest')
 data.setCell(0, 2, 'com.herokuapp.login.tests.NegativeLoginTests')
-data.setCell(0, 3, 1174);
+data.setCell(0, 3, 2095);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'loginNegativeTest')
 data.setCell(1, 2, 'com.herokuapp.login.tests.NegativeLoginTests')
-data.setCell(1, 3, 1062);
+data.setCell(1, 3, 1271);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'loginNegativeTest')
 data.setCell(2, 2, 'com.herokuapp.login.tests.NegativeLoginTests')
-data.setCell(2, 3, 1025);
+data.setCell(2, 3, 903);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'loginNegativeTest')
 data.setCell(3, 2, 'com.herokuapp.login.tests.NegativeLoginTests')
-data.setCell(3, 3, 647);
+data.setCell(3, 3, 710);
 window.suiteTableData['NegativeTestSuite']= { tableData: data, tableDiv: 'times-div-NegativeTestSuite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 11 seconds</span>
+              <span class="suite-total-time">Total running time: 13 seconds</span>
               <div id="times-div-NegativeTestSuite">
               </div> <!-- times-div-NegativeTestSuite -->
             </div> <!-- times-div -->
@@ -755,16 +693,16 @@ data.addRows(2);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'loginTest')
 data.setCell(0, 2, 'com.herokuapp.login.tests.PositiveLoginTests')
-data.setCell(0, 3, 1184);
+data.setCell(0, 3, 1584);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'loginTest')
 data.setCell(1, 2, 'com.herokuapp.login.tests.PositiveLoginTests')
-data.setCell(1, 3, 759);
+data.setCell(1, 3, 973);
 window.suiteTableData['PositiveTestSuite']= { tableData: data, tableDiv: 'times-div-PositiveTestSuite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 9 seconds</span>
+              <span class="suite-total-time">Total running time: 14 seconds</span>
               <div id="times-div-PositiveTestSuite">
               </div> <!-- times-div-PositiveTestSuite -->
             </div> <!-- times-div -->
@@ -784,28 +722,20 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(4);
+data.addRows(2);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'broken_links_test')
 data.setCell(0, 2, 'com.herokuapp.homepage.tests.HomePageTests')
-data.setCell(0, 3, 3881);
+data.setCell(0, 3, 3412);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'broken_links_test')
+data.setCell(1, 1, 'page_elements_test')
 data.setCell(1, 2, 'com.herokuapp.homepage.tests.HomePageTests')
-data.setCell(1, 3, 2419);
-data.setCell(2, 0, 2)
-data.setCell(2, 1, 'page_elements_test')
-data.setCell(2, 2, 'com.herokuapp.homepage.tests.HomePageTests')
-data.setCell(2, 3, 65);
-data.setCell(3, 0, 3)
-data.setCell(3, 1, 'page_elements_test')
-data.setCell(3, 2, 'com.herokuapp.homepage.tests.HomePageTests')
-data.setCell(3, 3, 53);
+data.setCell(1, 3, 82);
 window.suiteTableData['HomePageTestSuite']= { tableData: data, tableDiv: 'times-div-HomePageTestSuite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 19 seconds</span>
+              <span class="suite-total-time">Total running time: 11 seconds</span>
               <div id="times-div-HomePageTestSuite">
               </div> <!-- times-div-HomePageTestSuite -->
             </div> <!-- times-div -->
@@ -905,47 +835,47 @@ return data;
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">setUp(firefox)</span>
-                <span class="method-start">1 ms</span>
+                <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">setUp(chrome)</span>
-                <span class="method-start">1 ms</span>
+                <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)</span>
-                <span class="method-start">3573 ms</span>
+                <span class="method-start">4135 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!)</span>
-                <span class="method-start">4010 ms</span>
+                <span class="method-start">4569 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">4750 ms</span>
+                <span class="method-start">5846 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">5074 ms</span>
+                <span class="method-start">6232 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp(firefox)</span>
-                <span class="method-start">5494 ms</span>
+                <span class="method-start">6597 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">loginNegativeTest(incorrectUsername, SuperSecretPassword!, Your username is invalid!)</span>
-                <span class="method-start">9487 ms</span>
+                <span class="method-start">11154 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">10138 ms</span>
+                <span class="method-start">12065 ms</span>
               </div> <!-- configuration-method after -->
               <div class="test-method">
                 <span class="method-name">loginNegativeTest(tomsmith, incorrectpassword!, Your password is invalid!)</span>
-                <span class="method-start">12303 ms</span>
+                <span class="method-start">15740 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">13329 ms</span>
+                <span class="method-start">16450 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
@@ -962,23 +892,23 @@ return data;
               </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">setUp(firefox)</span>
-                <span class="method-start">1 ms</span>
+                <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">loginTest</span>
-                <span class="method-start">3090 ms</span>
+                <span class="method-start">3652 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">4275 ms</span>
+                <span class="method-start">5237 ms</span>
               </div> <!-- configuration-method after -->
               <div class="test-method">
                 <span class="method-name">loginTest</span>
-                <span class="method-start">7626 ms</span>
+                <span class="method-start">7499 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">8386 ms</span>
+                <span class="method-start">8472 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
@@ -990,10 +920,6 @@ return data;
             <div class="chronological-class">
               <div class="chronological-class-name">com.herokuapp.homepage.tests.HomePageTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
-                <span class="method-name">setUp(firefox)</span>
-                <span class="method-start">0 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="configuration-method before">
                 <span class="method-name">setUp(chrome)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
@@ -1001,45 +927,23 @@ return data;
                 <img src="failed.png">
                 </img>
                 <span class="method-name">broken_links_test</span>
-                <span class="method-start">4507 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">broken_links_test</span>
-                <span class="method-start">7972 ms</span>
+                <span class="method-start">3514 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">8391 ms</span>
+                <span class="method-start">6929 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp(chrome)</span>
-                <span class="method-start">9138 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="configuration-method after">
-                <span class="method-name">tearDown</span>
-                <span class="method-start">10393 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="test-method">
-                <span class="method-name">page_elements_test</span>
-                <span class="method-start">12188 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">tearDown</span>
-                <span class="method-start">12254 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">setUp(firefox)</span>
-                <span class="method-start">12324 ms</span>
+                <span class="method-start">7691 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">page_elements_test</span>
-                <span class="method-start">18240 ms</span>
+                <span class="method-start">10715 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">18296 ms</span>
+                <span class="method-start">10798 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

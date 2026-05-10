@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="10" passed="8" failed="2" skipped="0">
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-09T20:48:40 EDT" name="NegativeTestSuite" finished-at="2026-05-09T20:48:55 EDT" duration-ms="14462">
+  <suite started-at="2026-05-10T10:30:27 EDT" name="NegativeTestSuite" finished-at="2026-05-10T10:30:45 EDT" duration-ms="17755">
     <groups>
     </groups>
-    <test started-at="2026-05-09T20:48:40 EDT" name="NegativeUserNameTest-Chrome" finished-at="2026-05-09T20:48:46 EDT" duration-ms="5490">
+    <test started-at="2026-05-10T10:30:27 EDT" name="NegativePasswordTest-Chrome" finished-at="2026-05-10T10:30:34 EDT" duration-ms="6591">
       <class name="com.herokuapp.login.tests.NegativeLoginTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@196a42c3]" started-at="2026-05-09T20:48:40 EDT" name="setUp" finished-at="2026-05-09T20:48:44 EDT" duration-ms="3573" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@75437611]" started-at="2026-05-10T10:30:27 EDT" name="setUp" finished-at="2026-05-10T10:30:32 EDT" duration-ms="4568" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,47 +18,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@196a42c3]" started-at="2026-05-09T20:48:44 EDT" name="loginNegativeTest" finished-at="2026-05-09T20:48:45 EDT" duration-ms="1174" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[incorrectUsername]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[SuperSecretPassword!]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Your username is invalid!]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginNegativeTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@196a42c3]" started-at="2026-05-09T20:48:45 EDT" name="tearDown" finished-at="2026-05-09T20:48:46 EDT" duration-ms="738" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
-    </test> <!-- NegativeUserNameTest-Chrome -->
-    <test started-at="2026-05-09T20:48:40 EDT" name="NegativePasswordTest-Chrome" finished-at="2026-05-09T20:48:46 EDT" duration-ms="5765">
-      <class name="com.herokuapp.login.tests.NegativeLoginTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@d737b89]" started-at="2026-05-09T20:48:40 EDT" name="setUp" finished-at="2026-05-09T20:48:44 EDT" duration-ms="4009" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@d737b89]" started-at="2026-05-09T20:48:44 EDT" name="loginNegativeTest" finished-at="2026-05-09T20:48:45 EDT" duration-ms="1062" status="PASS">
+        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@75437611]" started-at="2026-05-10T10:30:32 EDT" name="loginNegativeTest" finished-at="2026-05-10T10:30:33 EDT" duration-ms="1271" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -79,26 +39,26 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginNegativeTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@d737b89]" started-at="2026-05-09T20:48:45 EDT" name="tearDown" finished-at="2026-05-09T20:48:46 EDT" duration-ms="690" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@75437611]" started-at="2026-05-10T10:30:33 EDT" name="tearDown" finished-at="2026-05-10T10:30:34 EDT" duration-ms="742" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
     </test> <!-- NegativePasswordTest-Chrome -->
-    <test started-at="2026-05-09T20:48:40 EDT" name="NegativeUserNameTest-Firefox" finished-at="2026-05-09T20:48:52 EDT" duration-ms="11747">
+    <test started-at="2026-05-10T10:30:27 EDT" name="NegativeUserNameTest-Chrome" finished-at="2026-05-10T10:30:34 EDT" duration-ms="6968">
       <class name="com.herokuapp.login.tests.NegativeLoginTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@1349883]" started-at="2026-05-09T20:48:40 EDT" name="setUp" finished-at="2026-05-09T20:48:50 EDT" duration-ms="9486" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@53fb3dab]" started-at="2026-05-10T10:30:27 EDT" name="setUp" finished-at="2026-05-10T10:30:31 EDT" duration-ms="4135" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[firefox]]>
+                <![CDATA[chrome]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@1349883]" started-at="2026-05-09T20:48:50 EDT" name="loginNegativeTest" finished-at="2026-05-09T20:48:50 EDT" duration-ms="647" status="PASS">
+        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@53fb3dab]" started-at="2026-05-10T10:30:31 EDT" name="loginNegativeTest" finished-at="2026-05-10T10:30:33 EDT" duration-ms="2095" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -119,15 +79,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginNegativeTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@1349883]" started-at="2026-05-09T20:48:50 EDT" name="tearDown" finished-at="2026-05-09T20:48:52 EDT" duration-ms="1608" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@53fb3dab]" started-at="2026-05-10T10:30:33 EDT" name="tearDown" finished-at="2026-05-10T10:30:34 EDT" duration-ms="734" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
-    </test> <!-- NegativeUserNameTest-Firefox -->
-    <test started-at="2026-05-09T20:48:46 EDT" name="NegativePasswordTest-Firefox" finished-at="2026-05-09T20:48:55 EDT" duration-ms="8967">
+    </test> <!-- NegativeUserNameTest-Chrome -->
+    <test started-at="2026-05-10T10:30:27 EDT" name="NegativeUserNameTest-Firefox" finished-at="2026-05-10T10:30:41 EDT" duration-ms="13864">
       <class name="com.herokuapp.login.tests.NegativeLoginTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@3ba987b8]" started-at="2026-05-09T20:48:46 EDT" name="setUp" finished-at="2026-05-09T20:48:52 EDT" duration-ms="6809" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@33065d67]" started-at="2026-05-10T10:30:27 EDT" name="setUp" finished-at="2026-05-10T10:30:38 EDT" duration-ms="11154" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -138,7 +98,47 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@3ba987b8]" started-at="2026-05-09T20:48:52 EDT" name="loginNegativeTest" finished-at="2026-05-09T20:48:53 EDT" duration-ms="1025" status="PASS">
+        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@33065d67]" started-at="2026-05-10T10:30:38 EDT" name="loginNegativeTest" finished-at="2026-05-10T10:30:39 EDT" duration-ms="903" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[incorrectUsername]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SuperSecretPassword!]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginNegativeTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@33065d67]" started-at="2026-05-10T10:30:39 EDT" name="tearDown" finished-at="2026-05-10T10:30:41 EDT" duration-ms="1797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
+    </test> <!-- NegativeUserNameTest-Firefox -->
+    <test started-at="2026-05-10T10:30:34 EDT" name="NegativePasswordTest-Firefox" finished-at="2026-05-10T10:30:45 EDT" duration-ms="11159">
+      <class name="com.herokuapp.login.tests.NegativeLoginTests">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@79e4c792]" started-at="2026-05-10T10:30:34 EDT" name="setUp" finished-at="2026-05-10T10:30:43 EDT" duration-ms="9143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginNegativeTest(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@79e4c792]" started-at="2026-05-10T10:30:43 EDT" name="loginNegativeTest" finished-at="2026-05-10T10:30:44 EDT" duration-ms="710" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -159,19 +159,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginNegativeTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@3ba987b8]" started-at="2026-05-09T20:48:53 EDT" name="tearDown" finished-at="2026-05-09T20:48:55 EDT" duration-ms="1130" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.NegativeLoginTests@79e4c792]" started-at="2026-05-10T10:30:44 EDT" name="tearDown" finished-at="2026-05-10T10:30:45 EDT" duration-ms="1302" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
     </test> <!-- NegativePasswordTest-Firefox -->
   </suite> <!-- NegativeTestSuite -->
-  <suite started-at="2026-05-09T20:48:55 EDT" name="PositiveTestSuite" finished-at="2026-05-09T20:49:04 EDT" duration-ms="9538">
+  <suite started-at="2026-05-10T10:30:45 EDT" name="PositiveTestSuite" finished-at="2026-05-10T10:31:00 EDT" duration-ms="14955">
     <groups>
     </groups>
-    <test started-at="2026-05-09T20:48:55 EDT" name="PositiveUserNameTest-CH" finished-at="2026-05-09T20:49:00 EDT" duration-ms="5093">
+    <test started-at="2026-05-10T10:30:45 EDT" name="PositiveUserNameTest-CH" finished-at="2026-05-10T10:30:51 EDT" duration-ms="6050">
       <class name="com.herokuapp.login.tests.PositiveLoginTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@909217e]" started-at="2026-05-09T20:48:55 EDT" name="setUp" finished-at="2026-05-09T20:48:58 EDT" duration-ms="3089" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@7f485fda]" started-at="2026-05-10T10:30:45 EDT" name="setUp" finished-at="2026-05-10T10:30:49 EDT" duration-ms="3652" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -182,19 +182,19 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@909217e]" started-at="2026-05-09T20:48:58 EDT" name="loginTest" finished-at="2026-05-09T20:48:59 EDT" duration-ms="1184" status="PASS">
+        <test-method signature="loginTest()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@7f485fda]" started-at="2026-05-10T10:30:49 EDT" name="loginTest" finished-at="2026-05-10T10:30:50 EDT" duration-ms="1584" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@909217e]" started-at="2026-05-09T20:48:59 EDT" name="tearDown" finished-at="2026-05-09T20:49:00 EDT" duration-ms="817" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@7f485fda]" started-at="2026-05-10T10:30:50 EDT" name="tearDown" finished-at="2026-05-10T10:30:51 EDT" duration-ms="811" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.herokuapp.login.tests.PositiveLoginTests -->
     </test> <!-- PositiveUserNameTest-CH -->
-    <test started-at="2026-05-09T20:48:55 EDT" name="PositiveUserNameTest-FF" finished-at="2026-05-09T20:49:04 EDT" duration-ms="9538">
+    <test started-at="2026-05-10T10:30:45 EDT" name="PositiveUserNameTest-FF" finished-at="2026-05-10T10:31:00 EDT" duration-ms="14955">
       <class name="com.herokuapp.login.tests.PositiveLoginTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@48075da3]" started-at="2026-05-09T20:48:55 EDT" name="setUp" finished-at="2026-05-09T20:49:02 EDT" duration-ms="7625" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@35dab4eb]" started-at="2026-05-10T10:30:45 EDT" name="setUp" finished-at="2026-05-10T10:30:52 EDT" duration-ms="7499" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -205,23 +205,23 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@48075da3]" started-at="2026-05-09T20:49:02 EDT" name="loginTest" finished-at="2026-05-09T20:49:03 EDT" duration-ms="759" status="PASS">
+        <test-method signature="loginTest()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@35dab4eb]" started-at="2026-05-10T10:30:52 EDT" name="loginTest" finished-at="2026-05-10T10:30:53 EDT" duration-ms="973" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@48075da3]" started-at="2026-05-09T20:49:03 EDT" name="tearDown" finished-at="2026-05-09T20:49:04 EDT" duration-ms="1151" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.login.tests.PositiveLoginTests@35dab4eb]" started-at="2026-05-10T10:30:53 EDT" name="tearDown" finished-at="2026-05-10T10:31:00 EDT" duration-ms="6482" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.herokuapp.login.tests.PositiveLoginTests -->
     </test> <!-- PositiveUserNameTest-FF -->
   </suite> <!-- PositiveTestSuite -->
-  <suite started-at="2026-05-09T20:48:21 EDT" name="HomePageTestSuite" finished-at="2026-05-09T20:48:40 EDT" duration-ms="19506">
+  <suite started-at="2026-05-10T10:30:16 EDT" name="HomePageTestSuite" finished-at="2026-05-10T10:30:27 EDT" duration-ms="11523">
     <groups>
     </groups>
-    <test started-at="2026-05-09T20:48:21 EDT" name="HomePageTest-CH" finished-at="2026-05-09T20:48:34 EDT" duration-ms="13001">
+    <test started-at="2026-05-10T10:30:16 EDT" name="HomePageTest-CH" finished-at="2026-05-10T10:30:27 EDT" duration-ms="11523">
       <class name="com.herokuapp.homepage.tests.HomePageTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@350aac89]" started-at="2026-05-09T20:48:21 EDT" name="setUp" finished-at="2026-05-09T20:48:25 EDT" duration-ms="4507" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@272113c4]" started-at="2026-05-10T10:30:16 EDT" name="setUp" finished-at="2026-05-10T10:30:19 EDT" duration-ms="3514" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -232,17 +232,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="broken_links_test()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@350aac89]" started-at="2026-05-09T20:48:25 EDT" name="broken_links_test" finished-at="2026-05-09T20:48:29 EDT" duration-ms="3881" status="FAIL">
+        <test-method signature="broken_links_test()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@272113c4]" started-at="2026-05-10T10:30:19 EDT" name="broken_links_test" finished-at="2026-05-10T10:30:23 EDT" duration-ms="3412" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[There are brokenlinks: [[[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -> css selector: ul li a]] expected [true] but found [false]]]>
+              <![CDATA[There are brokenlinks: [[[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -> css selector: ul li a]] expected [true] but found [false]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: There are brokenlinks: [[[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (1964b3e5d64043bc082f5c2bb96eaceb)] -> css selector: ul li a]] expected [true] but found [false]
+              <![CDATA[java.lang.AssertionError: There are brokenlinks: [[[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -> css selector: ul li a], [[ChromeDriver: chrome on windows (eba7281079c0acdd2d03e41779945abf)] -> css selector: ul li a]] expected [true] but found [false]
 at org.testng.Assert.fail(Assert.java:111)
 at org.testng.Assert.failNotEquals(Assert.java:1578)
 at org.testng.Assert.assertTrue(Assert.java:57)
-at com.herokuapp.homepage.tests.HomePageTests.broken_links_test(HomePageTests.java:54)
+at com.herokuapp.homepage.tests.HomePageTests.broken_links_test(HomePageTests.java:48)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -271,11 +271,11 @@ at java.base/java.lang.Thread.run(Thread.java:832)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- broken_links_test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@350aac89]" started-at="2026-05-09T20:48:29 EDT" name="tearDown" finished-at="2026-05-09T20:48:30 EDT" duration-ms="746" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@272113c4]" started-at="2026-05-10T10:30:23 EDT" name="tearDown" finished-at="2026-05-10T10:30:23 EDT" duration-ms="761" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@350aac89]" started-at="2026-05-09T20:48:30 EDT" name="setUp" finished-at="2026-05-09T20:48:33 EDT" duration-ms="3050" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@272113c4]" started-at="2026-05-10T10:30:23 EDT" name="setUp" finished-at="2026-05-10T10:30:26 EDT" duration-ms="3024" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -286,95 +286,18 @@ at java.base/java.lang.Thread.run(Thread.java:832)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="page_elements_test()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@350aac89]" started-at="2026-05-09T20:48:33 EDT" name="page_elements_test" finished-at="2026-05-09T20:48:33 EDT" duration-ms="65" status="PASS">
+        <test-method signature="page_elements_test()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@272113c4]" started-at="2026-05-10T10:30:26 EDT" name="page_elements_test" finished-at="2026-05-10T10:30:26 EDT" duration-ms="82" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- page_elements_test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@350aac89]" started-at="2026-05-09T20:48:33 EDT" name="tearDown" finished-at="2026-05-09T20:48:34 EDT" duration-ms="701" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@272113c4]" started-at="2026-05-10T10:30:26 EDT" name="tearDown" finished-at="2026-05-10T10:30:27 EDT" duration-ms="690" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.herokuapp.homepage.tests.HomePageTests -->
     </test> <!-- HomePageTest-CH -->
-    <test started-at="2026-05-09T20:48:21 EDT" name="HomePageTest-FF" finished-at="2026-05-09T20:48:40 EDT" duration-ms="19506">
-      <class name="com.herokuapp.homepage.tests.HomePageTests">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@5a45133e]" started-at="2026-05-09T20:48:21 EDT" name="setUp" finished-at="2026-05-09T20:48:29 EDT" duration-ms="7972" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[firefox]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="broken_links_test()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@5a45133e]" started-at="2026-05-09T20:48:29 EDT" name="broken_links_test" finished-at="2026-05-09T20:48:31 EDT" duration-ms="2419" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[There are brokenlinks: [[[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -> css selector: ul li a], [[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -> css selector: ul li a], [[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -> css selector: ul li a]] expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: There are brokenlinks: [[[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -> css selector: ul li a], [[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -> css selector: ul li a], [[FirefoxDriver: firefox on windows (679098f3-3859-45f8-b437-0e531555c3a3)] -> css selector: ul li a]] expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at com.herokuapp.homepage.tests.HomePageTests.broken_links_test(HomePageTests.java:54)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:564)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1130)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:630)
-at java.base/java.lang.Thread.run(Thread.java:832)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- broken_links_test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@5a45133e]" started-at="2026-05-09T20:48:31 EDT" name="tearDown" finished-at="2026-05-09T20:48:33 EDT" duration-ms="1930" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@5a45133e]" started-at="2026-05-09T20:48:33 EDT" name="setUp" finished-at="2026-05-09T20:48:39 EDT" duration-ms="5916" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[firefox]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="page_elements_test()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@5a45133e]" started-at="2026-05-09T20:48:39 EDT" name="page_elements_test" finished-at="2026-05-09T20:48:39 EDT" duration-ms="53" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- page_elements_test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.herokuapp.homepage.tests.HomePageTests@5a45133e]" started-at="2026-05-09T20:48:39 EDT" name="tearDown" finished-at="2026-05-09T20:48:40 EDT" duration-ms="1166" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.herokuapp.homepage.tests.HomePageTests -->
-    </test> <!-- HomePageTest-FF -->
   </suite> <!-- HomePageTestSuite -->
-  <suite started-at="2026-05-09T20:49:04 EDT" name="Master Test Suite" finished-at="2026-05-09T20:49:04 EDT" duration-ms="0">
+  <suite started-at="2026-05-10T10:31:00 EDT" name="Master Test Suite" finished-at="2026-05-10T10:31:00 EDT" duration-ms="0">
     <groups>
     </groups>
   </suite> <!-- Master Test Suite -->

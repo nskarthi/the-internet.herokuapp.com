@@ -15,6 +15,7 @@ public class BrowserDriverFactory {
 	WebDriver driver;
 
 	public WebDriver createDriver(String browser, Boolean headless) {
+		System.out.println("Starting createDriver: " + driver);
 		switch (browser) {
 		case "firefox":
 			FirefoxOptions firefoxOptions = new FirefoxOptions();
@@ -46,7 +47,7 @@ public class BrowserDriverFactory {
 			driver = new ChromeDriver(chromeOptions);
 			break;
 		}
-
+		System.out.println("Ending createDriver: " + driver);
 		return driver;
 	}
 }

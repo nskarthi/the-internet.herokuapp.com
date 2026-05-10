@@ -1,27 +1,32 @@
 package com.herokuapp.login.tests;
 
-import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import com.herokuapp.base.BaseTest;
+import com.herokuapp.pages.FormAuthentication;
+import com.herokuapp.pages.HomePage;
+import com.herokuapp.pages.SecureAreaPage;
 
 public class PositiveLoginTests extends BaseTest {
 
 	@Test
-	public void loginTest() {
+	public void loginTest() throws InterruptedException {
 		System.out.println("Starting login test");
-		getDriver().findElement(By.linkText("Form Authentication")).click();
+		HomePage homePage = new HomePage();
 
-		getDriver().findElement(By.name("username")).sendKeys("tomsmith");
-		getDriver().findElement(By.name("password")).sendKeys("SuperSecretPassword!");
-		getDriver().findElement(By.cssSelector("button.radius")).click();
-
-		String flashMessage = getDriver().findElement(By.id("flash")).getText();
-		System.out.println(flashMessage);
+		homePage.clickFormAuthentication().
+			enterUsername("tomsmith").
+			enterPassword("SuperSecretPassword!").
+			clickLoginButton();
+		
+		SecureAreaPage secureAreaPage = new SecureAreaPage();
+		String flashMessage = secureAreaPage.getBannerText();
+		System.out.println("Flash Message: " + flashMessage);
 		Assert.assertTrue(flashMessage.contains("You logged into a secure area!"), "Not matching");
 
-		getDriver().findElement(By.cssSelector(".icon-signout")).click();
+		FormAuthentication formAuthentication = secureAreaPage.clickLogoutButton();
+		Assert.assertTrue(formAuthentication.isAt(), "Form AuthenticationPage not loaded");
 	}
 
 }

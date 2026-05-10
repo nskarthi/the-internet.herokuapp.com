@@ -1,30 +1,33 @@
 package com.herokuapp.homepage.tests;
 
-import java.net.HttpURLConnection;
-import java.net.URL;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import com.herokuapp.base.BaseTest;
+import com.herokuapp.pages.HomePage;
+import com.herokuapp.utils.Utilities;
 
 public class HomePageTests extends BaseTest {
 
 	@Test
 	public void page_elements_test() {
-		String heading = getDriver().findElement(By.className("heading")).getText();
-		String sub_heading = getDriver().findElement(By.tagName("h2")).getText();
+		System.out.println("Starting page_elements_test");
+		HomePage homePage = new HomePage();
+		String heading = homePage.getPageHeading();
+		String subHeading = homePage.getPageSubHeading();
 		Assert.assertTrue(heading.equals("Welcome to the-internet"), "header text doesn't match");
-		Assert.assertTrue(sub_heading.equals("Available Examples"), "sub-header text doesn't match");
+		Assert.assertTrue(subHeading.equals("Available Examples"), "sub-header text doesn't match");
 	}
 
 	@Test
 	public void broken_links_test() {
-		List<WebElement> allLinks = getDriver().findElements(By.cssSelector("ul li a"));
+		System.out.println("Starting broken_links_test");
+		HomePage homePage = new HomePage();
+		List<WebElement> allLinks = homePage.getAllLinkElemets();
 		List<WebElement> brokenLinks = new ArrayList<>();
 
 		for (WebElement element : allLinks) {
@@ -34,19 +37,10 @@ public class HomePageTests extends BaseTest {
 			if (url == null || url.isEmpty()) {
 				System.out.println("URL is empty or not configured");
 			} else {
-				try {
-					HttpURLConnection connection = (HttpURLConnection) new URL(url).openConnection();
-					connection.setRequestMethod("HEAD");
-					connection.connect();
-
-					int responseCode = connection.getResponseCode();
-					if (responseCode != 200)
-						brokenLinks.add(element);
-
+				int responseCode = Utilities.getURLStatus(url);
+				if (responseCode != 200) {
 					System.out.println(link_text + " (" + url + ") --> " + responseCode);
-
-				} catch (Exception e) {
-					System.out.println("Error: " + e.getMessage());
+					brokenLinks.add(element);
 				}
 			}
 		}

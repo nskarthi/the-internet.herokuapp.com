@@ -9,11 +9,56 @@
     <classes>
       <class name="com.herokuapp.login.tests.NegativeLoginTests">
         <methods>
+          <include name="loginNegativeTest_v0" invocation-numbers="0"/>
           <include name="setUp"/>
-          <include name="loginNegativeTest" invocation-numbers="0"/>
           <include name="tearDown"/>
         </methods>
       </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
     </classes>
   </test> <!-- NegativePasswordTest-Chrome(failed) -->
+  <test thread-count="3" parallel="tests" name="NegativeUserNameTest-Chrome(failed)" verbose="3">
+    <parameter name="password" value="SuperSecretPassword!"/>
+    <parameter name="browser" value="chrome"/>
+    <parameter name="expectedMessage" value="Your username is invalid!"/>
+    <parameter name="username" value="incorrectUsername"/>
+    <classes>
+      <class name="com.herokuapp.login.tests.NegativeLoginTests">
+        <methods>
+          <include name="loginNegativeTest_v0" invocation-numbers="0"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
+    </classes>
+  </test> <!-- NegativeUserNameTest-Chrome(failed) -->
+  <test thread-count="3" parallel="tests" name="NegativeUserNameTest-Firefox(failed)" verbose="3">
+    <parameter name="password" value="SuperSecretPassword!"/>
+    <parameter name="browser" value="firefox"/>
+    <parameter name="expectedMessage" value="Your username is invalid!"/>
+    <parameter name="username" value="incorrectUsername"/>
+    <classes>
+      <class name="com.herokuapp.login.tests.NegativeLoginTests">
+        <methods>
+          <include name="loginNegativeTest_v0" invocation-numbers="0"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
+    </classes>
+  </test> <!-- NegativeUserNameTest-Firefox(failed) -->
+  <test thread-count="3" parallel="tests" name="NegativePasswordTest-Firefox(failed)" verbose="3">
+    <parameter name="password" value="incorrectpassword!"/>
+    <parameter name="browser" value="firefox"/>
+    <parameter name="expectedMessage" value="Your password is invalid!"/>
+    <parameter name="username" value="tomsmith"/>
+    <classes>
+      <class name="com.herokuapp.login.tests.NegativeLoginTests">
+        <methods>
+          <include name="loginNegativeTest_v0" invocation-numbers="0"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.herokuapp.login.tests.NegativeLoginTests -->
+    </classes>
+  </test> <!-- NegativePasswordTest-Firefox(failed) -->
 </suite> <!-- Failed suite [NegativeTestSuite] -->

@@ -1,28 +1,57 @@
 package com.herokuapp.pages;
 
+import java.util.List;
+
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 
-public class HomePage {
+import com.herokuapp.base.BasePage;
 
-	WebDriver driver;
+public class HomePage extends BasePage {
+
 	By abTesting = By.linkText("A/B Testing");
 	By addRemoveElements = By.linkText("Add/Remove Elements");
 	By brokenImages = By.linkText("Broken Images");
+	By formAuthentication = By.linkText("Form Authentication");
+	By pageHeading = By.className("heading");
+	By pageSubHeading = By.tagName("h2");
+	By allLinks = By.cssSelector("ul li a");
 
-	public HomePage(WebDriver driver) {
-		this.driver = driver;
+	public String getPageHeading() {
+		System.out.println("Starting HomePage.getPageHeading()");
+		return driver().findElement(By.className("heading")).getText();
 	}
 
-	private void clickABTesting() {
-		driver.findElement(abTesting).click();
+	public List<WebElement> getAllLinkElemets() {
+		return driver().findElements(By.cssSelector("ul li a"));
 	}
 
-	private void clickAddRemoveElements() {
-		driver.findElement(addRemoveElements).click();
+	public String getPageSubHeading() {
+		return driver().findElement(By.tagName("h2")).getText();
 	}
 
-	private void clickBrokenImages() {
-		driver.findElement(brokenImages).click();
+	public HomePage clickABTesting() {
+		driver().findElement(abTesting).click();
+		return this;
+	}
+
+	public HomePage clickAddRemoveElements() {
+		driver().findElement(addRemoveElements).click();
+		return this;
+	}
+
+	public HomePage clickBrokenImages() {
+		driver().findElement(brokenImages).click();
+		return this;
+	}
+
+	public FormAuthentication clickFormAuthentication() {
+		driver().findElement(formAuthentication).click();
+		return new FormAuthentication();
+	}
+
+	@Override
+	public boolean isAt() {
+		return driver().findElement(abTesting).isDisplayed();
 	}
 }

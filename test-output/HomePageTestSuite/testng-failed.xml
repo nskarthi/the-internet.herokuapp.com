@@ -13,16 +13,4 @@
       </class> <!-- com.herokuapp.homepage.tests.HomePageTests -->
     </classes>
   </test> <!-- HomePageTest-CH(failed) -->
-  <test thread-count="3" parallel="tests" name="HomePageTest-FF(failed)" verbose="3">
-    <parameter name="browser" value="firefox"/>
-    <classes>
-      <class name="com.herokuapp.homepage.tests.HomePageTests">
-        <methods>
-          <include name="broken_links_test"/>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- com.herokuapp.homepage.tests.HomePageTests -->
-    </classes>
-  </test> <!-- HomePageTest-FF(failed) -->
 </suite> <!-- Failed suite [HomePageTestSuite] -->
