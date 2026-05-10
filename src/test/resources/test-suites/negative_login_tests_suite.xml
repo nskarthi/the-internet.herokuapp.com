@@ -1,0 +1,38 @@
+<suite name="NegativeTestSuite" verbose="3" thread-count="3" parallel="tests">
+	<test name="NegativeUserNameTest-Chrome">
+		<parameter name="username" value="incorrectUsername"></parameter>
+		<parameter name="password" value="SuperSecretPassword!"></parameter>
+		<parameter name="expectedMessage" value="Your username is invalid!"></parameter>
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="com.herokuapp.login.tests.NegativeLoginTests" />
+		</classes>
+	</test>
+	<test name="NegativeUserNameTest-Firefox">
+		<parameter name="username" value="incorrectUsername"></parameter>
+		<parameter name="password" value="SuperSecretPassword!"></parameter>
+		<parameter name="expectedMessage" value="Your username is invalid!"></parameter>
+		<parameter name="browser" value="firefox"></parameter>
+		<classes>
+			<class name="com.herokuapp.login.tests.NegativeLoginTests" />
+		</classes>
+	</test>
+	<test name="NegativePasswordTest-Chrome">
+		<parameter name="username" value="tomsmith"></parameter>
+		<parameter name="password" value="incorrectpassword!"></parameter>
+		<parameter name="expectedMessage" value="Your password is invalid!"></parameter>
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="com.herokuapp.login.tests.NegativeLoginTests" />
+		</classes>
+	</test>
+	<test name="NegativePasswordTest-Firefox">
+		<parameter name="username" value="tomsmith"></parameter>
+		<parameter name="password" value="incorrectpassword!"></parameter>
+		<parameter name="expectedMessage" value="Your password is invalid!"></parameter>
+		<parameter name="browser" value="firefox"></parameter>
+		<classes>
+			<class name="com.herokuapp.login.tests.NegativeLoginTests" />
+		</classes>
+	</test>
+</suite>

@@ -1,0 +1,14 @@
+<suite name="HomePageTestSuite" verbose="3" thread-count="3" parallel="tests">
+	<test name="HomePageTest-FF">
+		<parameter name="browser" value="firefox" />
+		<classes>
+			<class name="com.herokuapp.homepage.tests.HomePageTests" />
+		</classes>
+	</test>
+	<test name="HomePageTest-CH">
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="com.herokuapp.homepage.tests.HomePageTests" />
+		</classes>
+	</test>
+</suite>

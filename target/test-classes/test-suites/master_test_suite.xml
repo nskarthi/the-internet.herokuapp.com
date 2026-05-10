@@ -1,0 +1,9 @@
+<suite name="Master Test Suite" verbose="3" thread-count="3">
+    
+    <suite-files>
+        <suite-file path="homepage_tests_suite.xml" />
+        <suite-file path="negative_login_tests_suite.xml" />
+        <suite-file path="positive_login_tests_suite.xml" />
+    </suite-files>
+
+</suite>
